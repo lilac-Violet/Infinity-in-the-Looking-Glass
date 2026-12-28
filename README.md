@@ -9,6 +9,8 @@ Infinity in the Looking Glass is an interactive exploration of infinite reflecti
 - **Reflection science** — learn how light bounces, why angles matter, and why real reflections fade.
 - **Angle explorer** — change a mirror's angle and see a simplified ray-path sketch update.
 - **Mini quiz** — test your understanding with three quick questions.
+- **Bubble pop game** — pop as many floating iridescent bubbles as possible in 30 seconds; your best score is saved in the browser.
+- **Extra learning chapters** — explore virtual images, mirror types, reflection vocabulary, and a perfect-mirror thought experiment.
 
 ## 🌈 Visual direction
 A soft iridescent pastel universe: pearlescent pink, lavender, baby blue, mint and peach, layered with frosted-glass panels, gentle gradients, glowing mirror edges and tiny floating sparkles.
