@@ -1,32 +1,32 @@
-# ✧ Infinity in the Looking Glass
+# ✧ INFINITY // LOOKING GLASS
 
-**How many mirrors until you see infinity?**
+**Light is weirder than reality.**
 
-Infinity in the Looking Glass is an interactive exploration of infinite reflections, mirror angles, and the physics of light. Step into a dreamy mirror lab, experiment with a pair of facing mirrors, and discover why a simple reflection can look like an endless tunnel.
+A maximalist, cybernetic interactive playground exploring mirrors, prisms, light and the illusion of infinity. The old pastel mirror-maze interface has been rebuilt as a dark electric-purple optical lab, with sharp neon accents, abstract prism geometry and playful arcade energy.
 
-## ✨ What you can explore
-- **Interactive mirror lab** — adjust the angle and distance between two mirrors and watch an illustrative reflection tunnel respond.
-- **Reflection science** — learn how light bounces, why angles matter, and why real reflections fade.
-- **Angle explorer** — change a mirror's angle and see a simplified ray-path sketch update.
-- **Mini quiz** — test your understanding with three quick questions.
-- **Bubble pop game** — pop as many floating iridescent bubbles as possible in 30 seconds; your best score is saved in the browser.
-- **Extra learning chapters** — explore virtual images, mirror types, reflection vocabulary, and a perfect-mirror thought experiment.
+## Explore
+- **Prism Reactor:** rotate the prism artwork and change beam intensity to remix a stylized light-spectrum display.
+- **Light Files:** learn the difference between reflection, refraction and dispersion.
+- **Mirror Archives:** explore repeated reflections, virtual images, plane mirrors and curved mirrors.
+- **Bubble.exe:** a 30-second click/tap bubble-popping challenge with a locally saved best score.
+- **Pocket Glossary:** quick definitions for key optics vocabulary.
+- **Knowledge Check:** a three-question interactive quiz.
 
-## 🌈 Visual direction
-A soft iridescent pastel universe: pearlescent pink, lavender, baby blue, mint and peach, layered with frosted-glass panels, gentle gradients, glowing mirror edges and tiny floating sparkles.
+## Visual direction
+Dark cybernetic maximalism: near-black space, electric violet and ultraviolet glow, hot-pink and cyan accents, angular interface cuts, grid textures, orbit lines, abstract glass prisms and luminous spectrum beams.
 
-## 🚀 Run it
+## Run locally
 1. Download or clone this repository.
 2. Open `index.html` in a browser.
-3. No build tools or package installation are required.
+3. No build tools or package installation are needed.
 
-The page includes its CSS and JavaScript inline, so `index.html` works as a standalone page. The matching `style.css` and `script.js` are also included as separate files for easier editing.
+The complete CSS and JavaScript are embedded in `index.html`, so it works as a standalone page. Matching `style.css` and `script.js` are also provided separately for editing.
 
-## 🔬 A note about the science
-The reflection tunnel and reflection-count estimate are visual teaching models, not a physical ray-tracing simulation. The number of visible images in a real setup depends on mirror angle, size, alignment, reflectivity, and the observer's position. Real mirrors absorb and scatter some light, so repeated images become dimmer. The angle explorer is a simplified geometry sketch rather than a complete optical solver.
+## Science notes
+The Prism Reactor is a stylized visual interaction, not a physical optics solver. In real dispersion, different wavelengths refract by different amounts depending on the material and geometry. The mirror archive explains idealized reflection concepts; real mirrors absorb and scatter some light, so repeated images fade. A virtual image is an apparent source location of rays, not a physical object behind the mirror.
 
-## 💗 Inspiration
-I was inspired by the mesmerizing effect of standing between two mirrors and seeing reflections stretch endlessly into the distance. It made me curious about how something as simple as light bouncing between mirrors can create the illusion of infinity. I wanted to turn that everyday phenomenon into an interactive experience where people can experiment with reflections, explore the physics behind them, and discover how mathematics and light come together to create something that feels almost magical.
+## Inspiration
+Inspired by the strange beauty of light splitting through glass, the endless-feeling reflections between facing mirrors, and the idea that ordinary optics can look almost unreal. The redesign treats the topic like a neon science artifact — part optical laboratory, part arcade, part abstract digital universe.
 
 ---
-Made with curiosity, light, and a little sparkle. ✧
+Made with curiosity, photons and a little controlled chaos. ✦
